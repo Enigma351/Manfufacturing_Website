@@ -360,7 +360,7 @@ export const siteData = {
     description:
       'Whether you need swatch samples, custom fabric development, or bulk pricing, our team is ready to help.',
     contact: {
-      email: 'info@madhurgovindtextiles.com',
+      email: 'madhurgovindtextiles.com',
       phone: '+91 75061 36851',
       phoneRaw: '+917506136851',
       whatsapp: 'https://wa.me/917506136851?text=Hello%20Madhur%20Govind%20Textiles%2C%20I%20would%20like%20to%20inquire%20about%20your%20white%20fabrics.',
